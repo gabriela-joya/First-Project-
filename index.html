@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weekend Five</title>
+    <meta
+      name="description"
+      content="Five easy weekend picks for coffee, walks, food, free plans, and cozy resets near you."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar" aria-label="Weekend guide controls">
+        <a class="brand" href="#" aria-label="Weekend Five home">
+          <span class="brand-mark">5</span>
+          <span>Weekend Five</span>
+        </a>
+        <a class="ghost-link" href="mailto:hello@example.com?subject=Weekend%20Five%20spot">
+          Submit a spot
+        </a>
+      </section>
+
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="date-label">Sunday, June 28</p>
+          <h1 id="page-title">Five easy picks for a better weekend.</h1>
+          <p>
+            Coffee, fresh air, cheap bites, a free plan, and a cozy reset. Built
+            for quick decisions and low-effort joy.
+          </p>
+        </div>
+        <figure class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=1200&q=80"
+            alt="A sunny weekend path through trees"
+          />
+        </figure>
+      </section>
+
+      <section class="filters" aria-label="Filter weekend picks by mood">
+        <button class="filter-button active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="chill">Chill</button>
+        <button class="filter-button" type="button" data-filter="outdoors">Outdoors</button>
+        <button class="filter-button" type="button" data-filter="cheap">Cheap</button>
+        <button class="filter-button" type="button" data-filter="date">Date</button>
+        <button class="filter-button" type="button" data-filter="solo">Solo</button>
+      </section>
+
+      <section class="picks" aria-label="This weekend's picks">
+        <article class="pick-card" data-tags="chill cheap solo">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+            alt="Coffee being poured into a cup"
+          />
+          <div class="pick-content">
+            <div class="pick-meta">
+              <span>Coffee</span>
+              <span>45 min</span>
+            </div>
+            <h2>Find a sunny table and order the house special.</h2>
+            <p>
+              Take a book, notes app, or nothing at all. Bonus move: walk ten
+              minutes after instead of scrolling in the car.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/coffee+near+me"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Open map
+            </a>
+          </div>
+        </article>
+
+        <article class="pick-card" data-tags="outdoors cheap solo date">
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+            alt="A green park path in warm light"
+          />
+          <div class="pick-content">
+            <div class="pick-meta">
+              <span>Fresh air</span>
+              <span>60 min</span>
+            </div>
+            <h2>Do the closest park loop before dinner.</h2>
+            <p>
+              Keep it simple: one loop, one water bottle, one photo you actually
+              like. No gear, no big plan.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/parks+near+me"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Open map
+            </a>
+          </div>
+        </article>
+
+        <article class="pick-card" data-tags="cheap date">
+          <img
+            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=900&q=80"
+            alt="Colorful tacos on plates"
+          />
+          <div class="pick-content">
+            <div class="pick-meta">
+              <span>Cheap bite</span>
+              <span>$15-ish</span>
+            </div>
+            <h2>Split two small plates somewhere casual.</h2>
+            <p>
+              Pick the place with a short menu and a line that moves. Sit
+              outside if there is a patio.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/cheap+food+near+me"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Open map
+            </a>
+          </div>
+        </article>
+
+        <article class="pick-card" data-tags="outdoors cheap date">
+          <img
+            src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=900&q=80"
+            alt="People gathered at an outdoor evening event"
+          />
+          <div class="pick-content">
+            <div class="pick-meta">
+              <span>Free plan</span>
+              <span>Tonight</span>
+            </div>
+            <h2>Search for a free outdoor event nearby.</h2>
+            <p>
+              Look for library calendars, plaza concerts, art walks, and park
+              pop-ups. Leave early if it is crowded.
+            </p>
+            <a
+              href="https://www.google.com/search?q=free+events+near+me+this+weekend"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Find events
+            </a>
+          </div>
+        </article>
+
+        <article class="pick-card" data-tags="chill solo date">
+          <img
+            src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=80"
+            alt="A cozy reading corner with books"
+          />
+          <div class="pick-content">
+            <div class="pick-meta">
+              <span>Indoor reset</span>
+              <span>90 min</span>
+            </div>
+            <h2>Build a tiny rainy-day ritual, even if it is sunny.</h2>
+            <p>
+              Library browse, matinee, puzzle table, or a long tea. The point is
+              quiet momentum, not productivity.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/library+near+me"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Open map
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section class="itinerary" aria-labelledby="itinerary-title">
+        <div>
+          <p class="section-kicker">Mini itinerary</p>
+          <h2 id="itinerary-title">Slow Sunday Reset</h2>
+        </div>
+        <ol>
+          <li><span>10:00</span>Coffee somewhere with natural light</li>
+          <li><span>11:15</span>Easy park loop or neighborhood walk</li>
+          <li><span>12:30</span>Cheap lunch, preferably outside</li>
+          <li><span>2:00</span>Library browse or matinee escape</li>
+          <li><span>5:00</span>Home early, phone away, week gently planned</li>
+        </ol>
+      </section>
+
+      <section class="submit" aria-labelledby="submit-title">
+        <div>
+          <p class="section-kicker">Have a better pick?</p>
+          <h2 id="submit-title">Send in a spot for next weekend.</h2>
+        </div>
+        <form action="mailto:hello@example.com" method="post" enctype="text/plain">
+          <label>
+            Spot
+            <input name="spot" type="text" placeholder="Neighborhood bakery" />
+          </label>
+          <label>
+            Why it works
+            <input name="why" type="text" placeholder="Great patio, under $10" />
+          </label>
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
